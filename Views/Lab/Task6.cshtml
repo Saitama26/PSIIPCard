@@ -1,0 +1,52 @@
+@model PSSIPCard.Models.Task6ViewModel
+@{
+    ViewData["Title"] = "Задание 6 — Пользовательская функция";
+}
+
+<h2>Задание 6 — Пользовательская функция</h2>
+<p class="text-muted">Вычисление по формуле: <strong>f(x) = 1 / √(a·x² + b·x + c)</strong></p>
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h5 class="card-title">Введите параметры</h5>
+        <form asp-action="Task6" method="post">
+            <div class="row g-3 mb-3">
+                <div class="col-md-3">
+                    <label class="form-label">a</label>
+                    <input type="number" step="any" class="form-control" asp-for="A" />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">b</label>
+                    <input type="number" step="any" class="form-control" asp-for="B" />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">c</label>
+                    <input type="number" step="any" class="form-control" asp-for="C" />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">x</label>
+                    <input type="number" step="any" class="form-control" asp-for="X" />
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Вычислить</button>
+        </form>
+    </div>
+</div>
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h5 class="card-title">Результат</h5>
+        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+        {
+            <div class="alert alert-danger">@Model.ErrorMessage</div>
+        }
+        else if (Model.Result.HasValue)
+        {
+            <p>
+                f(@Model.X) = 1 / √(@Model.A · @Model.X² + @Model.B · @Model.X + @Model.C)
+                = <strong>@Model.Result.Value.ToString("F6")</strong>
+            </p>
+        }
+    </div>
+</div>
+

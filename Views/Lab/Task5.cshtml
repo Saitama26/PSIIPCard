@@ -1,0 +1,52 @@
+@model PSSIPCard.Models.Task5ViewModel
+@{
+    ViewData["Title"] = "Задание 5 — Строки";
+}
+
+<h2>Задание 5 — Работа со строками</h2>
+<p class="text-muted">Операции со строковыми переменными.</p>
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h5 class="card-title">Исходные строки</h5>
+        <table class="table table-bordered">
+            <tr>
+                <td><strong>S1</strong></td>
+                <td>"@Model.S1"</td>
+            </tr>
+            <tr>
+                <td><strong>S2</strong></td>
+                <td>"@Model.S2"</td>
+            </tr>
+        </table>
+
+        <h5 class="card-title mt-4">Результаты</h5>
+        <table class="table table-bordered table-striped">
+            <tr>
+                <td>1. Длина строки S2</td>
+                <td><strong>@Model.S2Length</strong> символов</td>
+            </tr>
+            <tr>
+                <td>2. Встречается ли слово «Гродно» в строке S1?</td>
+                <td>
+                    @if (Model.ContainsGrodno)
+                    {
+                        <span class="badge bg-success">Да, встречается</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Нет, не встречается</span>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>3. @Model.N-й символ строки S2 (n = @Model.N)</td>
+                <td>
+                    Символ: <strong>'@Model.NthChar'</strong><br />
+                    Код символа (Unicode): <strong>@Model.NthCharAsciiCode</strong>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+

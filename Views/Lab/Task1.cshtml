@@ -1,0 +1,27 @@
+@model PSSIPCard.Models.Task1ViewModel
+@{
+    ViewData["Title"] = "Задание 1 — Использование оператора включения (using)";
+}
+
+<h2>Задание 1 — Использование оператора включения (using)</h2>
+<p class="text-muted">
+    Объединение двух заданий в одну страницу с помощью <code>partial views</code>
+    (аналог оператора <code>using</code> в C#).
+</p>
+
+<div class="card mt-3">
+    <div class="card-body">
+        @* Аналог include "task2.cshtml" — подключаем partial view для Задания 2 *@
+        <partial name="_Task2Partial" model="Model.Task2" />
+    </div>
+</div>
+
+<hr />
+
+<div class="card mt-3">
+    <div class="card-body">
+        @* Аналог include "task3.cshtml" — подключаем partial view для Задания 3 *@
+        <partial name="_Task3Partial" model="Model.Task3" />
+    </div>
+</div>
+

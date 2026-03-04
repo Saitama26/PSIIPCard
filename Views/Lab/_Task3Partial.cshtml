@@ -1,0 +1,12 @@
+@model PSSIPCard.Models.Task3ViewModel
+
+<h3>Задание 3 — Работа с операторами организации циклов</h3>
+<p class="text-muted">Вывод Фамилии и Имени n+5 раз (n = @Model.VariantNumber, итого @Model.RepeatCount раз) с использованием цикла <code>for</code>.</p>
+
+<ol class="list-group list-group-numbered">
+    @for (int i = 0; i < Model.Lines.Count; i++)
+    {
+        <li class="list-group-item">@Model.LastName @Model.FirstName</li>
+    }
+</ol>
+

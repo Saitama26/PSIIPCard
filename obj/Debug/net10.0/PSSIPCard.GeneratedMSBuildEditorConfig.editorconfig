@@ -1,0 +1,83 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PSSIPCard
+build_property.RootNamespace = PSSIPCard
+build_property.ProjectDir = D:\Programing\CSharp\aspnet\PSSIPCard\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Programing\CSharp\aspnet\PSSIPCard
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2sxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2syLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task3.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2szLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task4.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2s0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task5.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2s1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/Task6.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXFRhc2s2LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/_Task2Partial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXF9UYXNrMlBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Lab/_Task3Partial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFiXF9UYXNrM1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Programing/CSharp/aspnet/PSSIPCard/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-1x8zw4eics

@@ -1,0 +1,32 @@
+@model PSSIPCard.Models.Task2ViewModel
+
+<h3>Задание 2 — Работа с переменными и константами</h3>
+<p class="text-muted">Вычисление стоимости покупки, состоящей из нескольких тетрадей и такого же количества обложек.</p>
+
+<table class="table table-bordered">
+    <tr>
+        <td>Количество тетрадей (и обложек)</td>
+        <td><strong>@Model.NotebookCount</strong> шт.</td>
+    </tr>
+    <tr>
+        <td>Цена одной тетради (константа)</td>
+        <td><strong>@Model.NotebookPrice.ToString("F2")</strong> руб.</td>
+    </tr>
+    <tr>
+        <td>Цена одной обложки (константа)</td>
+        <td><strong>@Model.CoverPrice.ToString("F2")</strong> руб.</td>
+    </tr>
+    <tr>
+        <td>Стоимость тетрадей</td>
+        <td>@Model.NotebookCount × @Model.NotebookPrice.ToString("F2") = <strong>@Model.TotalNotebooksCost.ToString("F2")</strong> руб.</td>
+    </tr>
+    <tr>
+        <td>Стоимость обложек</td>
+        <td>@Model.NotebookCount × @Model.CoverPrice.ToString("F2") = <strong>@Model.TotalCoversCost.ToString("F2")</strong> руб.</td>
+    </tr>
+    <tr class="table-success">
+        <td><strong>Итого стоимость покупки</strong></td>
+        <td><strong>@Model.TotalCost.ToString("F2") руб.</strong></td>
+    </tr>
+</table>
+

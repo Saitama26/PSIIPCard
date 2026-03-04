@@ -1,0 +1,41 @@
+@model PSSIPCard.Models.Task4ViewModel
+@{
+    ViewData["Title"] = "Задание 4 — Массивы";
+}
+
+<h2>Задание 4 — Работа с массивами</h2>
+<p class="text-muted">Ассоциативный массив «Студент» с ключами и значениями стипендий.</p>
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h5 class="card-title">Массив студентов (Dictionary)</h5>
+        <table class="table table-bordered table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>№</th>
+                    <th>Ключ (Фамилия)</th>
+                    <th>Значение (Стипендия, руб.)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{ int index = 1; }
+                @foreach (var student in Model.Students)
+                {
+                    <tr>
+                        <td>@index</td>
+                        <td>@student.Key</td>
+                        <td>@student.Value.ToString("F2")</td>
+                    </tr>
+                    index++;
+                }
+            </tbody>
+            <tfoot>
+                <tr class="table-success">
+                    <td colspan="2"><strong>Суммарная стипендия:</strong></td>
+                    <td><strong>@Model.TotalScholarship.ToString("F2") руб.</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
